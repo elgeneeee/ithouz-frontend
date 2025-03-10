@@ -273,7 +273,6 @@ export function DataTable<TData, TValue>({
                                                             date > new Date() || date < new Date("1900-01-01")
                                                         }
                                                         components={{ Caption: CustomCaption }}
-                                                        initialFocus
                                                     />
                                                 </PopoverContent>
                                             </Popover>
